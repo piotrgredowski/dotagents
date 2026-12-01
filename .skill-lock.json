@@ -63,10 +63,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
       "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
-      "skillFolderHash": "75536dca18de17325a42013c5d4b330c526cd2ff",
+      "skillFolderHash": "724be596688c3cb5c711f191c540a8715e3bf274",
       "installedAt": "2026-05-21T14:43:44.530Z",
-      "updatedAt": "2026-11-29T11:55:55.022Z",
-      "commit": "968fb3156775cd86f2b2be8652fa25971b9ecacd"
+      "updatedAt": "2026-12-01T21:02:16.066Z",
+      "commit": "4229fa16b124c69762646bc0ad8eb5bb83dff072"
     },
     "vercel-composition-patterns": {
       "source": "vercel-labs/agent-skills",
@@ -245,9 +245,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/implement/SKILL.md",
-      "skillFolderHash": "4804b466ab26c9b9d8d42917547db133d1f20a9f",
+      "skillFolderHash": "40ddffb52da65368e3377acaa3fbc7b5683dc304",
       "installedAt": "2026-07-09T12:24:03.581Z",
-      "updatedAt": "2026-10-08T10:34:44.626Z"
+      "updatedAt": "2026-12-01T21:02:16.235Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "research": {
       "source": "mattpocock/skills",
