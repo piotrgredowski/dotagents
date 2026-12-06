@@ -8,8 +8,7 @@ A collection of **skills** (capabilities) for coding agents — such as [Pi](htt
   - `tdd` — test-driven development (red-green-refactor),
   - `diagnosing-bugs` — a diagnosis loop for hard bugs,
   - `oracle` — a second model acting as reviewer,
-  - `grilling` — relentless interviews to stress-test plans/designs,
-  - `pi-delegate` — delegating bounded subtasks to the local Pi agent.
+  - `grilling` — relentless interviews to stress-test plans/designs.
 - `.skill-lock.json` — a lockfile describing which skills come from which repositories and at which version. This file drives the automatic sync.
 - `scripts/update-skills.sh` — safely updates an isolated copy of the skills and lockfile, then replaces the tracked files only after a successful update.
 - `.github/workflows/update-skills.yml` — a GitHub Actions workflow (daily) that runs the update script and opens a PR with the diff.
