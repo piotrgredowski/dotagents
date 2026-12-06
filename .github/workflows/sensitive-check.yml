@@ -1,0 +1,39 @@
+name: Sensitive data check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  sensitive-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Scan all tracked files
+        run: python3 ./scripts/check-sensitive.py --all
+
+      - name: Run check-sensitive test suite
+        run: python3 ./scripts/test-check-sensitive.py
+
+      - name: Scan pull request commits
+        if: github.event_name == 'pull_request'
+        run: python3 ./scripts/check-sensitive.py --commits "${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}"
+
+      - name: Scan pushed commits
+        if: github.event_name == 'push'
+        run: |
+          if [[ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]]; then
+            python3 ./scripts/check-sensitive.py --commits "${{ github.event.before }}..${{ github.sha }}"
+          elif git rev-parse --verify "${{ github.sha }}^" >/dev/null 2>&1; then
+            python3 ./scripts/check-sensitive.py --commits "${{ github.sha }}^..${{ github.sha }}"
+          else
+            python3 ./scripts/check-sensitive.py --commits "${{ github.sha }}"
+          fi

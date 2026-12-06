@@ -11,7 +11,10 @@ A collection of **skills** (capabilities) for coding agents — such as [Pi](htt
   - `grilling` — relentless interviews to stress-test plans/designs.
 - `.skill-lock.json` — a lockfile describing which skills come from which repositories and at which version. This file drives the automatic sync.
 - `scripts/update-skills.sh` — safely updates an isolated copy of the skills and lockfile, then replaces the tracked files only after a successful update.
+- `scripts/check-sensitive.py` — scans staged files, commit messages, commits, and tracked files for secrets, personal paths, blocked files, and temporary commit markers (`WIP`, `fixup!`, `[PRIVATE]`, `DO NOT PUSH`).
+- `scripts/githooks/` and `scripts/install-hooks.sh` — local `pre-commit`, `commit-msg`, and `pre-push` hooks wired via `core.hooksPath`.
 - `.github/workflows/update-skills.yml` — a GitHub Actions workflow (daily) that runs the update script and opens a PR with the diff.
+- `.github/workflows/sensitive-check.yml` — a GitHub Actions workflow that runs sensitive-data checks and tests on pushes and pull requests.
 - `knowledge/` and `knowledge-sources/` — local knowledge stores (gitignored, never committed).
 
 ## How it works
@@ -24,6 +27,13 @@ A collection of **skills** (capabilities) for coding agents — such as [Pi](htt
 ## Quick start
 
 ```bash
+# install local pre-commit, commit-msg, and pre-push safety hooks
+./scripts/install-hooks.sh
+
+# run sensitive data checks manually
+python3 ./scripts/check-sensitive.py --staged
+python3 ./scripts/check-sensitive.py --all
+
 # update skills manually (locally)
 ./scripts/update-skills.sh
 ```

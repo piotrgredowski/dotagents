@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+scripts_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+stdin_data="$(cat)"
+
+if [[ -n "$stdin_data" ]]; then
+  printf '%s\n' "$stdin_data" | python3 "$scripts_dir/check-sensitive.py" --pre-push
+fi
+
+if command -v git-lfs >/dev/null 2>&1; then
+  if [[ -n "$stdin_data" ]]; then
+    printf '%s\n' "$stdin_data" | git lfs pre-push "$@"
+  else
+    git lfs pre-push "$@" </dev/null
+  fi
+fi

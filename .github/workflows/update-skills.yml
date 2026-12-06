@@ -31,6 +31,9 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: ./scripts/update-skills.sh
 
+      - name: Check for sensitive data
+        run: python3 ./scripts/check-sensitive.py --all
+
       - name: Create pull request
         id: create-pull-request
         uses: peter-evans/create-pull-request@v8
