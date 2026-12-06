@@ -1,8 +1,8 @@
 diff --git a/skills/implement/SKILL.md b/skills/implement/SKILL.md
-index bd49e47..993902c 100644
+index 0bdad76..5fd44c4 100644
 --- a/skills/implement/SKILL.md
 +++ b/skills/implement/SKILL.md
-@@ -10,6 +10,10 @@ If the user passes a ticket reference, fetch it from the issue tracker and state
+@@ -10,6 +10,10 @@ If the user passes a ticket reference, fetch it (and its spec, if any) from the
  
  Call the Skill tool with "tdd" where possible, at pre-agreed seams.
  
@@ -12,4 +12,4 @@ index bd49e47..993902c 100644
 +
  Run typechecking regularly, single test files regularly, and the full test suite once at the end.
  
- Once done, call the Skill tool with "code-review" to review the work.
+ Once done, commit your work to the current branch.
