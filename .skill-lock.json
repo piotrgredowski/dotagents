@@ -124,6 +124,17 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-05T11:56:43.045Z"
     },
+    "hyperframes": {
+      "commit": "3d855cb6693311d16892ce15bd5b56c9e86fada9",
+      "installedAt": "2026-09-29T23:23:57.860Z",
+      "pluginName": "core-skills",
+      "skillFolderHash": "27713a8f94b948c252ac2aa456b71c5b0b1a6e66",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "updatedAt": "2026-12-07T13:24:21.830Z"
+    },
     "hyperframes-cli": {
       "commit": "6672e8ed841b177cbe41c8282f1bfa61d9e068fc",
       "installedAt": "2026-05-08T09:18:03.578Z",
@@ -173,6 +184,17 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-05T11:56:43.637Z"
+    },
+    "media-use": {
+      "commit": "3d855cb6693311d16892ce15bd5b56c9e86fada9",
+      "installedAt": "2026-09-29T23:23:57.870Z",
+      "pluginName": "core-skills",
+      "skillFolderHash": "0898c976cf2ea5a258fff1b4fc4982898c90d0f3",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "updatedAt": "2026-12-07T13:24:25.725Z"
     },
     "oracle": {
       "commit": "2f04f44d3c1bb4c111ca5a07cacbee8ed13886df",
@@ -232,13 +254,14 @@
       "updatedAt": "2026-10-08T10:34:40.540Z"
     },
     "teach": {
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "installedAt": "2026-07-09T12:24:03.585Z",
-      "skillFolderHash": "3fd617b610e59acbb99644de1ef37e394ff53cd1",
+      "skillFolderHash": "d4df5a54aa4c4d5f105c0822446896f296d23867",
       "skillPath": "skills/productivity/teach/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-08T10:34:45.856Z"
+      "updatedAt": "2026-12-07T13:24:19.102Z"
     },
     "tmux": {
       "commit": "f677b412d9d23e40d81335d3817b2ac73f767d7f",
@@ -316,28 +339,6 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
       "updatedAt": "2026-11-21T11:00:20.424Z"
-    },
-    "hyperframes": {
-      "commit": "8e8333e8b9a30104a4af0efac7178f1766ef3eff",
-      "installedAt": "2026-09-29T23:23:57.860Z",
-      "pluginName": "core-skills",
-      "skillFolderHash": "53cbd720cc57573a652ecd308fb729ea59a48386",
-      "skillPath": "skills/hyperframes/SKILL.md",
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
-      "updatedAt": "2026-12-06T18:28:17.998Z"
-    },
-    "media-use": {
-      "commit": "8e8333e8b9a30104a4af0efac7178f1766ef3eff",
-      "installedAt": "2026-09-29T23:23:57.870Z",
-      "pluginName": "core-skills",
-      "skillFolderHash": "e8ce057baf9d8a6b54575f8810ee952334adfbbb",
-      "skillPath": "skills/media-use/SKILL.md",
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
-      "updatedAt": "2026-12-06T18:28:22.407Z"
     }
   },
   "version": 3
