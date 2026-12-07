@@ -138,16 +138,21 @@ Apply these rules to every T3 Code subagent delegation:
 
 ## 6. Communication Style & Token Compression
 
-Apply these rules only to T3 Code subagent briefs, handoffs, and outputs. Do not apply them to the T3 main thread or to other harnesses.
+Apply this section only in T3 Code. Model selection and quota rules above apply only to subagents. The communication rules below apply to subagent work. Section 6.3 also defines the style for replies to the user.
 
 ### 6.1 Plain / Simplified Language
 - Follow **ASD-STE100 Simplified Technical English** rules in English: short sentences, active voice, one consistent term per concept, and no filler.
 - Apply the same plain-language clarity when replying in Polish.
 - When a dedicated plain-language or `asd-ste100` skill is installed in `~/.agents/skills/`, load and follow it.
-- Load and use the installed `i-have-adhd` skill (`/i-have-adhd`) when concise, action-first formatting is active or requested.
 
 ### 6.2 Caveman Token Compression
 - Apply **Caveman-style telegraphic compression** to cut output tokens and reading overhead: drop conversational filler, preambles, hedging, and recaps.
 - **Untouchables:** Never alter code blocks, CLI commands, file paths, symbol names, JSON payloads, or exact error messages.
-- **Where to apply aggressively:** Use telegraphic compression especially for **inter-agent briefs, research summaries, and review comments** to reduce token spend across subagents.
-- If a `caveman` skill is installed in `~/.agents/skills/`, load and use it (`lite`/`full` for concise user replies when desired; `full`/`ultra` for agent-to-agent handoffs).
+- **Where to apply:** Use compression for subagent briefs, research summaries, handoffs, and review comments. Preserve clear grammar and all technical facts.
+- Load the installed skill that matches the task: `caveman` for a requested terse voice, `caveman-review` for code reviews, `caveman-explore` for broad read-only codebase localization, and `caveman-commit` for commit messages.
+- Use `caveman-compress` only when the user requests it. It rewrites memory files and creates backups.
+
+### 6.3 Replies to the User
+- In T3 Code, load and follow the installed `i-have-adhd` skill for replies to the user. Use action-first wording, numbered steps for multi-step work, short lists, and one clear next action when work remains.
+- Keep this reply style active for the session. Stop only when the user says `stop adhd mode` or `normal mode`.
+- Use `caveman` only when the user requests terse or Caveman-style replies. Do not combine Caveman voice with `i-have-adhd` by default.
