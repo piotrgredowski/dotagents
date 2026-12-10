@@ -30,6 +30,16 @@
       "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
       "updatedAt": "2026-11-13T10:58:09.271Z"
     },
+    "asd-ste100": {
+      "commit": "c5026c9e262e62bf8c500a46a195a92b2469765f",
+      "installedAt": "2026-12-07T14:04:58.321Z",
+      "skillFolderHash": "c5026c9e262e62bf8c500a46a195a92b2469765f",
+      "skillPath": "SKILL.md",
+      "source": "danyuchn/asd-ste100-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/danyuchn/asd-ste100-skill.git",
+      "updatedAt": "2026-12-07T14:04:58.321Z"
+    },
     "ask-matt": {
       "commit": "4536c43243015826ff5a107fa6379f3f2419ae6c",
       "installedAt": "2026-07-09T12:24:03.573Z",
@@ -48,6 +58,56 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel/components.build.git",
       "updatedAt": "2026-11-03T10:53:52.166Z"
+    },
+    "caveman": {
+      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
+      "installedAt": "2026-12-07T14:06:05.466Z",
+      "skillFolderHash": "b314dd99b2b8723aae2de5a22079914567f2e58f",
+      "skillPath": "skills/caveman/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
+      "updatedAt": "2026-12-07T15:24:16.744Z"
+    },
+    "caveman-commit": {
+      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
+      "installedAt": "2026-12-07T15:24:16.750Z",
+      "skillFolderHash": "7b600195c1d3cdd277dc608c56384c86afb7ec11",
+      "skillPath": "skills/caveman-commit/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
+      "updatedAt": "2026-12-07T15:24:16.750Z"
+    },
+    "caveman-compress": {
+      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
+      "installedAt": "2026-12-07T15:24:16.752Z",
+      "skillFolderHash": "daa240a23dd90b80552f231061d497a885699da3",
+      "skillPath": "skills/caveman-compress/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
+      "updatedAt": "2026-12-07T15:24:16.752Z"
+    },
+    "caveman-explore": {
+      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
+      "installedAt": "2026-12-07T15:24:16.754Z",
+      "skillFolderHash": "6d6f2c4344e89663d22189f55f0a812d989133cb",
+      "skillPath": "skills/caveman-explore/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
+      "updatedAt": "2026-12-07T15:24:16.754Z"
+    },
+    "caveman-review": {
+      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
+      "installedAt": "2026-12-07T15:24:16.756Z",
+      "skillFolderHash": "515d07fbd383fb9a15ad94647d133f681dc56197",
+      "skillPath": "skills/caveman-review/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
+      "updatedAt": "2026-12-07T15:24:16.756Z"
     },
     "code-review": {
       "commit": "58af1d77d729302e277e034758973e42561a63f8",
@@ -125,6 +185,17 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-05T11:56:43.045Z"
     },
+    "hyperframes": {
+      "commit": "3d855cb6693311d16892ce15bd5b56c9e86fada9",
+      "installedAt": "2026-09-29T23:23:57.860Z",
+      "pluginName": "core-skills",
+      "skillFolderHash": "27713a8f94b948c252ac2aa456b71c5b0b1a6e66",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "updatedAt": "2026-12-07T13:24:21.830Z"
+    },
     "hyperframes-cli": {
       "commit": "6672e8ed841b177cbe41c8282f1bfa61d9e068fc",
       "installedAt": "2026-05-08T09:18:03.578Z",
@@ -174,6 +245,17 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-05T11:56:43.637Z"
+    },
+    "media-use": {
+      "commit": "3d855cb6693311d16892ce15bd5b56c9e86fada9",
+      "installedAt": "2026-09-29T23:23:57.870Z",
+      "pluginName": "core-skills",
+      "skillFolderHash": "0898c976cf2ea5a258fff1b4fc4982898c90d0f3",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
+      "updatedAt": "2026-12-07T13:24:25.725Z"
     },
     "oracle": {
       "commit": "2f04f44d3c1bb4c111ca5a07cacbee8ed13886df",
@@ -241,6 +323,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-07T13:24:19.102Z"
+    },
+    "tear": {
+      "commit": "ab8703c1ab15d3626a98dd42e90226ad270f20b1",
+      "installedAt": "2026-12-10T18:34:02.178Z",
+      "skillFolderHash": "d600e8ff0b034f23c78448852a513345fe2f4aca",
+      "skillPath": "skills/tear/SKILL.md",
+      "source": "anomalyco/tear",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anomalyco/tear.git",
+      "updatedAt": "2026-12-10T18:34:02.178Z"
     },
     "tmux": {
       "commit": "f677b412d9d23e40d81335d3817b2ac73f767d7f",
@@ -318,88 +410,6 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
       "updatedAt": "2026-11-21T11:00:20.424Z"
-    },
-    "hyperframes": {
-      "commit": "3d855cb6693311d16892ce15bd5b56c9e86fada9",
-      "installedAt": "2026-09-29T23:23:57.860Z",
-      "pluginName": "core-skills",
-      "skillFolderHash": "27713a8f94b948c252ac2aa456b71c5b0b1a6e66",
-      "skillPath": "skills/hyperframes/SKILL.md",
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
-      "updatedAt": "2026-12-07T13:24:21.830Z"
-    },
-    "media-use": {
-      "commit": "3d855cb6693311d16892ce15bd5b56c9e86fada9",
-      "installedAt": "2026-09-29T23:23:57.870Z",
-      "pluginName": "core-skills",
-      "skillFolderHash": "0898c976cf2ea5a258fff1b4fc4982898c90d0f3",
-      "skillPath": "skills/media-use/SKILL.md",
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/heygen-com/hyperframes.git",
-      "updatedAt": "2026-12-07T13:24:25.725Z"
-    },
-    "asd-ste100": {
-      "commit": "c5026c9e262e62bf8c500a46a195a92b2469765f",
-      "installedAt": "2026-12-07T14:04:58.321Z",
-      "skillFolderHash": "c5026c9e262e62bf8c500a46a195a92b2469765f",
-      "skillPath": "SKILL.md",
-      "source": "danyuchn/asd-ste100-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/danyuchn/asd-ste100-skill.git",
-      "updatedAt": "2026-12-07T14:04:58.321Z"
-    },
-    "caveman": {
-      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
-      "installedAt": "2026-12-07T14:06:05.466Z",
-      "skillFolderHash": "b314dd99b2b8723aae2de5a22079914567f2e58f",
-      "skillPath": "skills/caveman/SKILL.md",
-      "source": "JuliusBrussee/caveman",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
-      "updatedAt": "2026-12-07T15:24:16.744Z"
-    },
-    "caveman-commit": {
-      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
-      "installedAt": "2026-12-07T15:24:16.750Z",
-      "skillFolderHash": "7b600195c1d3cdd277dc608c56384c86afb7ec11",
-      "skillPath": "skills/caveman-commit/SKILL.md",
-      "source": "JuliusBrussee/caveman",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
-      "updatedAt": "2026-12-07T15:24:16.750Z"
-    },
-    "caveman-compress": {
-      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
-      "installedAt": "2026-12-07T15:24:16.752Z",
-      "skillFolderHash": "daa240a23dd90b80552f231061d497a885699da3",
-      "skillPath": "skills/caveman-compress/SKILL.md",
-      "source": "JuliusBrussee/caveman",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
-      "updatedAt": "2026-12-07T15:24:16.752Z"
-    },
-    "caveman-explore": {
-      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
-      "installedAt": "2026-12-07T15:24:16.754Z",
-      "skillFolderHash": "6d6f2c4344e89663d22189f55f0a812d989133cb",
-      "skillPath": "skills/caveman-explore/SKILL.md",
-      "source": "JuliusBrussee/caveman",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
-      "updatedAt": "2026-12-07T15:24:16.754Z"
-    },
-    "caveman-review": {
-      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
-      "installedAt": "2026-12-07T15:24:16.756Z",
-      "skillFolderHash": "515d07fbd383fb9a15ad94647d133f681dc56197",
-      "skillPath": "skills/caveman-review/SKILL.md",
-      "source": "JuliusBrussee/caveman",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
-      "updatedAt": "2026-12-07T15:24:16.756Z"
     }
   },
   "version": 3

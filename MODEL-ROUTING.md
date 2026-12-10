@@ -25,7 +25,7 @@ Balance subagent work across independent provider pools so tight subscription li
 | `codex` | OpenAI Plus (tight $20 quota) | Avoid `xhigh`, `max`, and `ultra`. Never use `SOLVER_MAX` for routine planning ($8.00 / $40.00 per 1M vs. $2.00 / $10.00 for `AUDITOR`). `AUDITOR` is strictly for very complex/high-risk audits, reviews, and critical debugging; use `CODER_MEDIUM_FALLBACK_1` for standard Codex coding/reviews when Codex is needed. |
 | `claudeAgent` | Claude Pro (tight $20 quota) | Avoid `ultrathink` and `ultracode: true` unless genuinely needed. `ARCHITECT` is strictly for very complex architecture, irreversible/high-risk specs, and critical debugging — never simple or standard planning. Keep `ARCHITECT` at `effort: medium` unless the module is truly large. |
 | `acpRegistry_glm_agent` | GLM Coding Lite | Defaults to `thought_level: max`. Always pass an explicit `thought_level` (`low`, `medium`, or `high`; `xhigh` only for budget critical-bug fallback). |
-| `pi` | OpenCode Go / Pi | `opencode-go/*` mirrors spare `$20` OpenAI and Claude rate-limit windows. `openai-codex/*` shares OpenAI account quota (does not spare OpenAI Plus). Do **not** use `opencode-go/deepseek-v4-pro`. Free/contributor models carry the hard zero-sensitive-data rule. |
+| `opencode` | OpenCode Go | `opencode-go/*` models use the OpenCode provider and mirror spare `$20` OpenAI and Claude rate-limit windows. `openai-codex/*` shares OpenAI account quota (does not spare OpenAI Plus). Do **not** use `opencode-go/deepseek-v4-pro`. Free/contributor models carry the hard zero-sensitive-data rule. |
 | `acpRegistry_mistral_vibe` | Free / Mistral Vibe ($0) | **Hard Security Rule:** NEVER send secrets, credentials, API keys, PII, customer data, or proprietary/confidential business logic or code. |
 
 ### 2.2 Role Registry
@@ -46,13 +46,13 @@ Balance subagent work across independent provider pools so tight subscription li
 | T3 · Planning & Hard Coding | `CODER_HIGH_FALLBACK` | Fallback (rate limit) | `antigravity` | `claude-sonnet-5-5` | default | Rate-limit fallback for `CODER_HIGH` under Antigravity pool. |
 | T4 · Medium Coding & Standard Review | `CODER_MEDIUM` | Primary | `acpRegistry_glm_agent` | `glm-5.4` | `thought_level: medium \| high` (`xhigh` budget critical-bug only) | Primary simple/medium coder, routine cross-provider reviews, review fixes, first-line hard-bug attempt. |
 | T4 · Medium Coding & Standard Review | `CODER_MEDIUM_FALLBACK_1` | Fallback / Overflow (direct quota) | `codex` | `gpt-6.1-terra` | `reasoningEffort: medium \| high` | Standard Codex medium coder and standard cross-provider spec/diff reviewer (consumes tight quota, half the cost of `AUDITOR`). |
-| T4 · Medium Coding & Standard Review | `CODER_MEDIUM_FALLBACK_2` | Fallback / Overflow (mirror) | `pi` | `opencode-go/gpt-6-luna` | `thinking: medium \| high` | Mirror-pool fallback for medium coding, simple fan-out, lightweight cross-provider reviews, and review fixes (spares tight quota). |
-| T5 · Research & Light | `RESEARCHER` | Primary | `pi` | `opencode-go/deepseek-v4.1-flash` | `thinking: low \| high` | Pre-planning repo context/briefs, light fan-out, routine review fixes. |
-| T5 · Research & Light | `CODER_LOW` | Primary (mirror) | `pi` | `opencode-go/claude-haiku-5-5` | default | Lightweight simple fan-out/overflow via mirror pool. |
+| T4 · Medium Coding & Standard Review | `CODER_MEDIUM_FALLBACK_2` | Fallback / Overflow (mirror) | `opencode` | `opencode-go/gpt-6-luna` | `variant: medium \| high` | Mirror-pool fallback for medium coding, simple fan-out, lightweight cross-provider reviews, and review fixes (spares tight quota). |
+| T5 · Research & Light | `RESEARCHER` | Primary | `opencode` | `opencode-go/deepseek-v4.1-flash` | `variant: low \| high` | Pre-planning repo context/briefs, light fan-out, routine review fixes. |
+| T5 · Research & Light | `CODER_LOW` | Primary (mirror) | `opencode` | `opencode-go/claude-haiku-5-5` | default | Lightweight simple fan-out/overflow via mirror pool. |
 | T5 · Research & Light | `CODER_LOW_FALLBACK` | Fallback (direct quota) | `claudeAgent` | `claude-haiku-5-5` | default | Direct-pool fallback for `CODER_LOW` (consumes tight quota). |
 | T5 · Research & Light | `CODER_MICRO` | Primary | `acpRegistry_glm_agent` | `glm-5.3-flash` | `thought_level: low \| high` | Very simple tasks (lowest-cost paid tier). |
 | T6 · Free ($0) | `CODER_FREE` | Primary | `acpRegistry_mistral_vibe` | `zai-glm-5-3-flash-vibe-free` | default | $0 trivial tasks, simple docs, boilerplate. **Zero sensitive data.** |
-| T6 · Free ($0) | `CODER_FREE_FALLBACK` | Fallback | `pi` | `opencode-go/iceman-contributor-free` | default | $0 fallback for `CODER_FREE`. **Zero sensitive data.** |
+| T6 · Free ($0) | `CODER_FREE_FALLBACK` | Fallback | `opencode` | `opencode-go/iceman-contributor-free` | default | $0 fallback for `CODER_FREE`. **Zero sensitive data.** |
 
 ---
 
